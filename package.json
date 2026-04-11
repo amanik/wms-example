@@ -1,0 +1,8 @@
+{
+  "name": "usfoods-wms-agent-demo",
+  "version": "1.0.0",
+  "description": "US Foods WMS Agent Chat UI Demo — Interactive prototype for supply chain exception management",
+  "scripts": {
+    "start": "npx serve -s . -l ${PORT:-3000}"
+  }
+}
